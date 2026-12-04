@@ -7,6 +7,16 @@ Prédire, à partir des **ratios financiers** d'une entreprise, si elle fera fai
 
 ---
 
+## Implémentation actuelle
+
+Les notebooks utilisent le [dataset américain de faillite d'entreprise](https://www.kaggle.com/datasets/utkarshx27/american-companies-bankruptcy-prediction-dataset). Ils classent le statut historique des entreprises et utilisent un découpage 60/20/20 par entreprise.
+
+[Guide d'exécution et résultats](PROJECT.md) | [Notebooks](notebooks/)
+
+Les sections ci-dessous présentent le cadrage initial du projet.
+
+---
+
 ## Sommaire
 
 - [Business case](#business-case)
