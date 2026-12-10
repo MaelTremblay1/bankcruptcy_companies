@@ -24,4 +24,4 @@ Files: `06_week4_final_evaluation.ipynb`, `report/`
 
 What I did myself: I defined what Week 4 had to cover and kept the same company split as before. I froze the model and the cutoffs before opening the test set, set the rule for replacing the Random Forest, fixed the mistakes listed in AI_AUDIT and wrote the interpretation of the results.
 
-What the AI helped with: Claude wrote about 40% of the notebook code and the first drafts of the explanations and the report. I reviewed everything, re-ran it and checked every number.
+What the AI helped with: I estimate that Claude wrote about 50% of the notebook code and the first drafts of the explanations. I reviewed everything, and checked every number.
