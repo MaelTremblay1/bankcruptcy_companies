@@ -95,13 +95,7 @@ It also gave the numbers of an earlier draft, with the instruction: *« si mes c
 
 *I need to do Week 3: compare several models with the Week 2 baselines. The dataset has several years per company, so I want 5-fold cross-validation grouped by company on the training set, with average precision as the metric. For HistGradientBoosting, early stopping holds out random rows, so it has to be disabled and the number of iterations tuned instead. The final model and its cutoff must be chosen on validation, without touching the test set.*
 
-**Original prompt (verbatim).**
 
-> Pending Maël's original message.
-
-**English translation.**
-
-*Pending Maël's original message.*
 
 **Constraints and effect.** The hyperparameter search used five company-grouped folds on the training data. Histogram Gradient Boosting used a fixed number of iterations, with its built-in early stopping disabled. The final model and its cutoff were selected on the validation set: Random Forest (max depth 8) reached an average precision of 0.204, and the F1-maximising cutoff was 0.125. The implementation and results are in [notebook 05](https://github.com/MaelTremblay1/bankcruptcy_companies/blob/main/notebooks/05_week3_model_development.ipynb).
 
@@ -121,12 +115,5 @@ It also gave the numbers of an earlier draft, with the instruction: *« si mes c
 
 *Add the balanced logistic regression from Week 2 as the reference baseline in the validation table, and check that the gain is not due to chance. Also add a feature selection experiment: all 20 variables vs. 10 variables chosen inside each training fold.*
 
-**Original prompt (verbatim).**
-
-> Pending Maël's original message.
-
-**English translation.**
-
-*Pending Maël's original message.*
 
 **Constraints and effect.** The revised version added the balanced logistic regression from Week 2 and a feature selection experiment comparing all 20 variables with 10 variables selected within each training fold. On validation, Random Forest scored 0.204 average precision and the Week 2 baseline scored 0.143. A company-level bootstrap gave a 95% interval of [0.029, 0.095] for the gain. The 10-variable model scored 0.199, so the 20 variables were kept. The implementation and results are in [notebook 05](https://github.com/MaelTremblay1/bankcruptcy_companies/blob/main/notebooks/05_week3_model_development.ipynb).
