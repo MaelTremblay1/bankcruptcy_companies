@@ -81,54 +81,52 @@ It also gave the numbers of an earlier draft, with the instruction: *« si mes c
 
 ---
 
-Prompt 1 — Model development
+## M1 — Company-grouped model selection (Maël Tremblay)
 
-Tool and date. To confirm with Maël.
+**Tool and date.** To confirm with Maël.
 
-Stake. Week 3 compared the candidate models with the Week 2 baselines. Because the dataset contains several years per company, the validation protocol had to keep all observations from each company together.
+**Stake.** Week 3 compared the candidate models with the Week 2 baselines. Because the dataset contains several years per company, the validation protocol had to keep all observations from each company together.
 
-Prompt (rephrased in French)
+**Prompt (rephrased in French).**
 
-Je dois faire la Week 3 : comparer plusieurs modèles avec les baselines de la Week 2. Le dataset a plusieurs années par entreprise, donc je veux une validation croisée à 5 folds groupés par entreprise sur le train, avec l'average precision comme métrique. Pour HistGradientBoosting, l'early stopping met de côté des lignes au hasard, donc il faut le désactiver et régler le nombre d'itérations. Le modèle final et son seuil doivent être choisis sur la validation, sans toucher au test.
+> Je dois faire la Week 3 : comparer plusieurs modèles avec les baselines de la Week 2. Le dataset a plusieurs années par entreprise, donc je veux une validation croisée à 5 folds groupés par entreprise sur le train, avec l'average precision comme métrique. Pour HistGradientBoosting, l'early stopping met de côté des lignes au hasard, donc il faut le désactiver et régler le nombre d'itérations. Le modèle final et son seuil doivent être choisis sur la validation, sans toucher au test.
 
-English translation of the rephrased prompt
+**English translation of the rephrased prompt.**
 
-I need to do Week 3: compare several models with the Week 2 baselines. The dataset has several years per company, so I want 5-fold cross-validation grouped by company on the training set, with average precision as the metric. For HistGradientBoosting, early stopping holds out random rows, so it has to be disabled and the number of iterations tuned instead. The final model and its cutoff must be chosen on validation, without touching the test set.
+*I need to do Week 3: compare several models with the Week 2 baselines. The dataset has several years per company, so I want 5-fold cross-validation grouped by company on the training set, with average precision as the metric. For HistGradientBoosting, early stopping holds out random rows, so it has to be disabled and the number of iterations tuned instead. The final model and its cutoff must be chosen on validation, without touching the test set.*
 
-Original prompt and English translation
+**Original prompt (verbatim).**
 
-Original prompt (verbatim)
+> Pending Maël's original message.
 
-Pending Maël's original message.
+**English translation.**
 
-English translation
+*Pending Maël's original message.*
 
-Pending Maël's original message.
+**Constraints and effect.** The hyperparameter search used five company-grouped folds on the training data. Histogram Gradient Boosting used a fixed number of iterations, with its built-in early stopping disabled. The final model and its cutoff were selected on the validation set: Random Forest (max depth 8) reached an average precision of 0.204, and the F1-maximising cutoff was 0.125. The implementation and results are in [notebook 05](https://github.com/MaelTremblay1/bankcruptcy_companies/blob/main/notebooks/05_week3_model_development.ipynb).
 
-Constraints and effect. The hyperparameter search used five company-grouped folds on the training data. Histogram Gradient Boosting used a fixed number of iterations, with its built-in early stopping disabled. The final model and its cutoff were selected on the validation set: Random Forest (max depth 8) reached an average precision of 0.204, and the F1-maximising cutoff was 0.125. The implementation and results are in notebook 05.
+---
 
-Prompt 2 — Notebook revision
+## M2 — Notebook revision (Maël Tremblay)
 
-Tool and date. To confirm with Maël.
+**Tool and date.** To confirm with Maël.
 
-Stake. The new models had to be compared with the actual Week 2 baseline, and the feature selection could not see the companies used to score it.
+**Stake.** The new models had to be compared with the actual Week 2 baseline, and the feature selection could not see the companies used to score it.
 
-Prompt (rephrased in French)
+**Prompt (rephrased in French).**
 
-Ajoute la régression logistique balanced de la Week 2 comme baseline de référence dans le tableau de validation, et vérifie que le gain n'est pas dû au hasard. Ajoute aussi une expérience de sélection de variables : les 20 variables contre 10 variables choisies à l'intérieur de chaque fold d'entraînement.
+> Ajoute la régression logistique balanced de la Week 2 comme baseline de référence dans le tableau de validation, et vérifie que le gain n'est pas dû au hasard. Ajoute aussi une expérience de sélection de variables : les 20 variables contre 10 variables choisies à l'intérieur de chaque fold d'entraînement.
 
-English translation of the rephrased prompt
+**English translation of the rephrased prompt.**
 
-Add the balanced logistic regression from Week 2 as the reference baseline in the validation table, and check that the gain is not due to chance. Also add a feature selection experiment: all 20 variables vs. 10 variables chosen inside each training fold.
+*Add the balanced logistic regression from Week 2 as the reference baseline in the validation table, and check that the gain is not due to chance. Also add a feature selection experiment: all 20 variables vs. 10 variables chosen inside each training fold.*
 
-Original prompt and English translation
+**Original prompt (verbatim).**
 
-Original prompt (verbatim)
+> Pending Maël's original message.
 
-Pending Maël's original message.
+**English translation.**
 
-English translation
+*Pending Maël's original message.*
 
-Pending Maël's original message.
-
-Constraints and effect. The revised version added the balanced logistic regression from Week 2 and a feature selection experiment comparing all 20 variables with 10 variables selected within each training fold. On validation, Random Forest scored 0.204 average precision and the Week 2 baseline scored 0.143. A company-level bootstrap gave a 95% interval of [0.029, 0.095] for the gain. The 10-variable model scored 0.199, so the 20 variables were kept. The implementation and results are in notebook 05.
+**Constraints and effect.** The revised version added the balanced logistic regression from Week 2 and a feature selection experiment comparing all 20 variables with 10 variables selected within each training fold. On validation, Random Forest scored 0.204 average precision and the Week 2 baseline scored 0.143. A company-level bootstrap gave a 95% interval of [0.029, 0.095] for the gain. The 10-variable model scored 0.199, so the 20 variables were kept. The implementation and results are in [notebook 05](https://github.com/MaelTremblay1/bankcruptcy_companies/blob/main/notebooks/05_week3_model_development.ipynb).
