@@ -6,8 +6,9 @@ Each entry is a real interaction with an AI assistant. Original prompts are quot
 | --- | --- | --- | --- |
 | Y1 | Yanis Messas | 3 | Constraining the Week 4 work: data schema, anti-leakage rules, statistical assumptions, checks |
 | Y2 | Yanis Messas | 3 | From a bare request ("do the notebook") to a constrained one (consistency with notebooks 01–05) |
-| M1 | Maël Tremblay | 2 | Company-grouped model selection and comparison with the Week 2 baseline |
 | T1 | Thibault Michel | 1 | Using the project specification and labs to guide data preparation and baselines |
+| M1 | Maël Tremblay | 2 | Company-grouped model selection and comparison with the Week 2 baseline |
+| M2 | Maël Tremblay | 2 | Notebook revision: Week 2 baseline, robustness checks and feature selection |
 
 ---
 
