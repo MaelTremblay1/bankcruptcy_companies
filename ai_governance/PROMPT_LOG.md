@@ -88,7 +88,7 @@ It also gave the numbers of an earlier draft, with the instruction: *« si mes c
 
 **Stake.** Week 3 compared the candidate models with the Week 2 baselines. Because the dataset contains several years per company, the validation protocol had to keep all observations from each company together.
 
-**Prompt (rephrased in French).**
+**Prompt .**
 
 > Je dois faire la Week 3 : comparer plusieurs modèles avec les baselines de la Week 2. Le dataset a plusieurs années par entreprise, donc je veux une validation croisée à 5 folds groupés par entreprise sur le train, avec l'average precision comme métrique. Pour HistGradientBoosting, l'early stopping met de côté des lignes au hasard, donc il faut le désactiver et régler le nombre d'itérations. Le modèle final et son seuil doivent être choisis sur la validation, sans toucher au test.
 
@@ -108,7 +108,7 @@ It also gave the numbers of an earlier draft, with the instruction: *« si mes c
 
 **Stake.** The new models had to be compared with the actual Week 2 baseline, and the feature selection could not see the companies used to score it.
 
-**Prompt (rephrased in French).**
+**Prompt .**
 
 > Ajoute la régression logistique balanced de la Week 2 comme baseline de référence dans le tableau de validation, et vérifie que le gain n'est pas dû au hasard. Ajoute aussi une expérience de sélection de variables : les 20 variables contre 10 variables choisies à l'intérieur de chaque fold d'entraînement.
 
