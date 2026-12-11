@@ -27,15 +27,15 @@ Each entry is a real interaction with an AI assistant. Original prompts are quot
 
 ## M1 — Company-grouped model selection (Maël Tremblay)
 
-**Tool and date.** To confirm with Maël.
+**Tool.** Claude code
 
 **Stake.** Week 3 compared the candidate models with the Week 2 baselines. Because the dataset contains several years per company, the validation protocol had to keep all observations from each company together.
 
-**Prompt (rephrased in French)**
+**Prompt**
 
 > Je dois faire la Week 3 : comparer plusieurs modèles avec les baselines de la Week 2. Le dataset a plusieurs années par entreprise, donc je veux une validation croisée à 5 folds groupés par entreprise sur le train, avec l'average precision comme métrique. Pour HistGradientBoosting, l'early stopping met de côté des lignes au hasard, donc il faut le désactiver et régler le nombre d'itérations. Le modèle final et son seuil doivent être choisis sur la validation, sans toucher au test.
 
-**English translation of the rephrased prompt.**
+**English translation.**
 
 *I need to do Week 3: compare several models with the Week 2 baselines. The dataset has several years per company, so I want 5-fold cross-validation grouped by company on the training set, with average precision as the metric. For HistGradientBoosting, early stopping holds out random rows, so it has to be disabled and the number of iterations tuned instead. The final model and its cutoff must be chosen on validation, without touching the test set.*
 
@@ -45,11 +45,11 @@ Each entry is a real interaction with an AI assistant. Original prompts are quot
 
 ## M2 — Notebook revision (Maël Tremblay)
 
-**Tool and date.** To confirm with Maël.
+**Tool .** Claude code
 
 **Stake.** The new models had to be compared with the actual Week 2 baseline, and the feature selection could not see the companies used to score it.
 
-**Prompt (rephrased in French)**
+**Prompt .**
 
 > Ajoute la régression logistique balanced de la Week 2 comme baseline de référence dans le tableau de validation, et vérifie que le gain n'est pas dû au hasard. Ajoute aussi une expérience de sélection de variables : les 20 variables contre 10 variables choisies à l'intérieur de chaque fold d'entraînement.
 
@@ -67,11 +67,11 @@ Each entry is a real interaction with an AI assistant. Original prompts are quot
 
 **Stake.** The data preparation and baseline code set the protocol for later model comparisons. The supplied specification required the split to keep the annual observations of each company together.
 
-**Prompt (rephrased in French)**
+**Prompt .**
 
 > Je dois mettre en œuvre les étapes de la Week 1 que j’ai listées à partir du Lab 5. Je t’envoie le dataset, le cahier des charges et les labs pour te donner le contexte. Je vais implémenter le code moi-même et t’envoyer ce que j’ai fait étape par étape pour que tu vérifies que ça correspond aux consignes ou que tu m’aides si j’en ai besoin.
 
-**English translation of the rephrased prompt**
+**English translation .**
 
 > I need to carry out the Week 1 steps I listed based on Lab 5. I'm sending you the dataset, the project specification and the labs for context. I'll implement the code myself and send you what I've done one step at a time so you can check it against the instructions or help me if I need it.
 
