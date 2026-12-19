@@ -12,8 +12,6 @@ Les notebooks utilisent le [dataset américain de faillite d'entreprise](https:/
 
 [Guide d'exécution et résultats](PROJECT.md) | [Notebooks](notebooks/)
 
-Les sections ci-dessous présentent le cadrage initial du projet.
-
 ---
 
 ## Sommaire
@@ -38,7 +36,7 @@ Les sections ci-dessous présentent le cadrage initial du projet.
 | **Décision appuyée** | Accorder un crédit, provisionner un risque |
 | **Lien avec l'ingénierie financière** | Risque de crédit, Altman Z-score, cadre de Bâle |
 
-**Formalisation :** classification binaire, faillite (`1`) ou non (`0`) à un horizon donné.
+**Formalisation :** classification binaire, faillite (`1`) ou non (`0`).
 
 **Coût des erreurs :** rater une faillite (*faux négatif*) coûte beaucoup plus cher qu'une fausse alerte (*faux positif*). Le seuil de décision et les métriques en tiennent compte.
 
