@@ -1,7 +1,6 @@
 # Prédiction de faillite d'entreprise par Machine Learning
 
 > Projet de Machine Learning — ESILV, A4 S1
-> 🚧 **Statut : en cours**
 
 Prédire, à partir des **ratios financiers** d'une entreprise, si elle fera faillite. Le projet met l'accent sur un pipeline **rigoureux et sans fuite de données**, des **métriques adaptées au déséquilibre des classes**, et un usage **documenté et audité** de l'IA générative.
 
@@ -173,17 +172,6 @@ L'usage de l'IA générative est documenté au fil du projet dans le dossier [`a
 | [`PROMPT_LOG.md`](ai_governance/PROMPT_LOG.md) | 4 à 6 interactions clés : prompt « nu » vs prompt contraint (schéma des données, frontières anti-leakage, hypothèses statistiques, procédure de repli), ce qui a été gardé ou rejeté |
 | [`AI_AUDIT.md`](ai_governance/AI_AUDIT.md) | Au moins 4 erreurs réelles de l'IA : code fautif, cause racine, correction, preuve (score avant/après) |
 | [`CONTRIBUTIONS.md`](ai_governance/CONTRIBUTIONS.md) | Tableau module × étudiant : ce qui a été conçu par l'étudiant et ce qui a été généré par l'IA |
-
----
-
-## Équipe et modules
-
-| Module | Contenu | Responsable |
-|---|---|---|
-| **M1 : Données et EDA** | Chargement, qualité, statistiques, visualisations | *À définir* |
-| **M2 : Prétraitement et features** | Imputation, outliers, scaling, déséquilibre, sélection de variables | *À définir* |
-| **M3 : Modélisation** | Baseline, AutoML, modèles avancés, ensembles, algorithme hors cours | *À définir* |
-| **M4 : Évaluation et interprétation** | Protocole de validation, métriques, IC, tests statistiques, SHAP | *À définir* |
 
 ---
 
